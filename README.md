@@ -210,41 +210,6 @@ python database.py
 python agents.py
 ```
 
----
-
-## 🎥 Demo
-
-### Creating the Demo Video (4 Minutes)
-
-#### Script Structure:
-
-**[0:00 - 0:30]** Problem Statement
-- Show current manual bottlenecks
-- Display architecture diagram
-
-**[0:30 - 1:00]** Solution Overview
-- Introduce 4 agents
-- Explain workflow
-
-**[1:00 - 3:00]** Live Demonstration
-- Open web interface
-- Click "Start Workflow"
-- Show each agent working:
-  - Sales Agent finding RFPs
-  - Technical Agent matching products
-  - Pricing Agent calculating costs
-  - Master Agent consolidating response
-
-**[3:00 - 3:30]** Results
-- Show final consolidated response
-- Display spec match percentage
-- Show total pricing
-
-**[3:30 - 4:00]** Impact & Tech Stack
-- Highlight key metrics (99% faster, 100% accuracy)
-- Technology stack overview
-
----
 
 ## 🛠️ Technology Stack
 
